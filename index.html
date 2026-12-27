@@ -1,8 +1,14 @@
 <!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>投票サイト</title>
+<title>出馬表</title>
 <style>
-a{display:block;margin:20px;padding:28px;border-radius:12px;font-size:22px;text-align:center;text-decoration:none;background:#8c1d2c;color:#fff}
+a{display:block;margin:20px;padding:28px;border-radius:12px;font-size:22px;text-align:center;text-decoration:none;background:#14663a;color:#fff}
 </style>
-<a href="intent://www.ipat.jra.go.jp/#Intent;scheme=https;package=jp.co.yahoo.android.ybrowser;end">投票サイトを開く</a>
+<a id="c" href="intent://www.jra.go.jp/keiba/#Intent;scheme=https;package=com.microsoft.emmx;end">出馬表を開く</a>
+<script>
+var u=new URLSearchParams(location.search).get('u');
+if(u&&u.indexOf('https://')===0){
+  document.getElementById('c').href='intent://'+u.slice(8)+'#Intent;scheme=https;package=com.microsoft.emmx;end';
+}
+</script>
