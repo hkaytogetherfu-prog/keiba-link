@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>出馬表と投票</title>
+<style>
+a{display:block;margin:20px;padding:28px;border-radius:12px;font-size:22px;text-align:center;text-decoration:none;background:#14663a;color:#fff}
+.v{background:#8c1d2c}
+</style>
+<a id="c" href="https://www.jra.go.jp/keiba/" target="_blank" rel="noopener">出馬表を開く</a>
+<a class="v" href="https://www.ipat.jra.go.jp/sp/" target="_blank" rel="noopener">投票サイトを開く</a>
+<script>
+var u=new URLSearchParams(location.search).get('u');
+if(u&&u.indexOf('https://')===0)document.getElementById('c').href=u;
+</script>
