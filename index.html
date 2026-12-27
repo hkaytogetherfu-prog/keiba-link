@@ -8,11 +8,11 @@ a{display:block;margin:20px;padding:28px;border-radius:12px;font-size:22px;text-
 .y{background:#333}
 </style>
 <a class="y" href="intent://www.youtube.com/user/jraofficial#Intent;scheme=https;package=com.google.android.youtube;end">YouTubeを開く</a>
-<a id="c" href="intent://www.jra.go.jp/keiba/#Intent;scheme=https;package=jp.co.yahoo.android.ybrowser;end">出馬表をYahooで開く</a>
-<a class="v" href="intent://www.ipat.jra.go.jp/sp/#Intent;scheme=https;package=com.android.chrome;S.com.android.browser.application_id=touhyou;B.create_new_tab=true;end">投票サイトをChromeで開く</a>
+<a id="c" href="intent://www.jra.go.jp/keiba/#Intent;scheme=https;package=com.android.chrome;S.com.android.browser.application_id=shutuba;B.create_new_tab=true;end">出馬表を開く</a>
+<a class="v" href="intent://www.ipat.jra.go.jp/#Intent;scheme=https;package=com.android.chrome;S.com.android.browser.application_id=touhyou;B.create_new_tab=true;end">投票サイトを開く</a>
 <script>
 var u=new URLSearchParams(location.search).get('u');
 if(u&&u.indexOf('https://')===0){
-  document.getElementById('c').href='intent://'+u.slice(8)+'#Intent;scheme=https;package=jp.co.yahoo.android.ybrowser;end';
+  document.getElementById('c').href='intent://'+u.slice(8)+'#Intent;scheme=https;package=com.android.chrome;S.com.android.browser.application_id=shutuba;B.create_new_tab=true;end';
 }
 </script>
